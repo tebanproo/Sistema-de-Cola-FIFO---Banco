@@ -32,37 +32,48 @@ src/
 ├── vista/
 │ └── Main.java
 
+---
 
+°Ejecución del programa
 
-Ejecución del programa
-
-Requisitos:
+°Requisitos
 - Java JDK 11 o superior
 
-Enlace diagrama de clases UML :
-- https://lucid.app/lucidchart/53a5a037-9139-48d4-8439-fc88cdd6b513/edit?viewport_loc=-201%2C-1296%2C1782%2C818%2C0_0&invitationId=inv_06569452-3126-4346-965a-64046c5d3d03
-
-Compilar:
-
-```bash
+°Compilar
+bash
 javac vista/Main.java
 
+°Ejecutar: 
+java vista.Main
 
-Implementación FIFO
+
+°Implementación FIFO
 
 Se utilizó la interfaz Queue<Cliente> junto con la clase LinkedList de Java.
 
 offer() → Agrega un cliente al final de la cola
+
 poll() → Atiende (elimina) el primer cliente
+
 peek() → Consulta el siguiente cliente sin eliminarlo
 
-Pruebas
+Esto garantiza que el primer cliente en entrar sea el primero en ser atendido.
+
+°Pruebas
 
 Se realizaron pruebas básicas para validar:
 
-Inserción de clientes
-Atención en orden correcto
-Verificación de cola vacía
-Tamaño de la cola
+-Inserción de clientes.
 
-Esto garantiza que el primer cliente en entrar sea el primero en ser atendido.
+-Atención en orden correcto.
+
+-Verificación de cola vacía.
+
+-Tamaño de la cola.
+
+Diagrama de clases UML:
+https://lucid.app/lucidchart/53a5a037-9139-48d4-8439-fc88cdd6b513/edit?viewport_loc=-201%2C-1296%2C1782%2C818%2C0_0&invitationId=inv_06569452-3126-4346-965a-64046c5d3d03
+
+Autor
+Quelber Esteban Rincon Martinez
+
