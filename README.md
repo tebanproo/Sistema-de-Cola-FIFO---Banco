@@ -23,13 +23,21 @@ Funcionalidades
 Estructura del proyecto
 
 src/
+
 ├── modelo/
+
 │ └── Cliente.java
+
 │
+
 ├── controlador/
+
 │ └── ColaBanco.java
+
 │
+
 ├── vista/
+
 │ └── Main.java
 
 ---
